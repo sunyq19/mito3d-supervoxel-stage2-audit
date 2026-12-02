@@ -1,0 +1,38 @@
+{
+  "beta16_val_clean": {
+    "gt": 230,
+    "pred": 187,
+    "tp": 139,
+    "fp": 48,
+    "fn": 91,
+    "f1": 0.6666666666666666,
+    "merges": 28,
+    "splits": 19,
+    "ratios": {
+      "final_fg_dice": 0.826,
+      "gt_in_raw_queries_pct": 91.895,
+      "gt_in_kept_queries_pct": 86.201,
+      "gt_in_final_pred_pct": 83.413,
+      "final_pred_precision_pct": 81.865,
+      "unclaimed_gt_on_tp_share_pct": 37.601,
+      "unclaimed_gt_on_fn_share_pct": 62.399
+    },
+    "fn_buckets": {
+      "total_fn": 91,
+      "unclaimed_never_in_raw": 33,
+      "unclaimed_killed_by_score_or_filter": 23,
+      "unclaimed_final_lt50": 56,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 15,
+      "claimed_split": 7,
+      "claimed_bg_bleed_or_partial": 13
+    },
+    "fp_buckets": {
+      "total_fp": 48,
+      "pure_bg_lt10_gt": 13,
+      "merge_pred": 9,
+      "split_piece": 16,
+      "single_gt_low_iou": 10
+    }
+  }
+}

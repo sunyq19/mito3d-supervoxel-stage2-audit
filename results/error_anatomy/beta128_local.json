@@ -1,0 +1,144 @@
+{
+  "clean16": {
+    "method": "clean16",
+    "summary": {
+      "gt": 193,
+      "pred": 232,
+      "tp": 98,
+      "fp": 134,
+      "fn": 95,
+      "f1": 0.4611764705882353,
+      "merges": 25,
+      "splits": 48,
+      "ratios": {
+        "final_fg_dice": 0.877,
+        "gt_in_raw_queries_pct": null,
+        "gt_in_kept_queries_pct": null,
+        "gt_in_final_pred_pct": 85.277,
+        "final_pred_precision_pct": 90.232,
+        "unclaimed_gt_on_tp_share_pct": 31.32,
+        "unclaimed_gt_on_fn_share_pct": 68.68
+      },
+      "fn_buckets": {
+        "total_fn": 95,
+        "unclaimed_never_in_raw": 0,
+        "unclaimed_killed_by_score_or_filter": 0,
+        "unclaimed_final_lt50": 27,
+        "unclaimed_but_sem_ge50": 0,
+        "claimed_merged": 42,
+        "claimed_split": 22,
+        "claimed_bg_bleed_or_partial": 4
+      },
+      "fp_buckets": {
+        "total_fp": 134,
+        "pure_bg_lt10_gt": 8,
+        "merge_pred": 21,
+        "split_piece": 62,
+        "single_gt_low_iou": 43
+      }
+    },
+    "gt_contact_geometry": {
+      "total_gt": 193,
+      "gt_touch_2vox": 141,
+      "gt_touch_4vox": 150,
+      "gt_fg_vox": 7238097,
+      "cleft2_vox": 243785,
+      "cleft4_vox": 678213,
+      "pct_gt_touching_32nm": 73.06,
+      "pct_gt_touching_64nm": 77.72,
+      "pct_fg_vox_in_cleft2_32nm": 3.368,
+      "pct_fg_vox_in_cleft4_64nm": 9.37
+    },
+    "merge_anatomy": {
+      "total_merges": 25,
+      "dist_le_2vox_32nm": 19,
+      "dist_2_to_4vox_64nm": 0,
+      "dist_gt_4vox_64nm": 6,
+      "separated_by_cleft2_cut": 22,
+      "oracle_cleft2_cut_f1": 0.5,
+      "oracle_cleft2_cut_tp_fp_fn": [
+        126,
+        185,
+        67
+      ],
+      "oracle_cleft2_cut_merges_left": 6
+    },
+    "split_anatomy": {
+      "total_splits": 48,
+      "at_16slice_seam": 23,
+      "cropped_disconnected_gt": 8,
+      "interior_or_xy_split": 17
+    }
+  },
+  "unet_bc": {
+    "method": "unet_bc",
+    "summary": {
+      "gt": 193,
+      "pred": 151,
+      "tp": 83,
+      "fp": 68,
+      "fn": 110,
+      "f1": 0.48255813953488375,
+      "merges": 27,
+      "splits": 18,
+      "ratios": {
+        "final_fg_dice": 0.916,
+        "gt_in_raw_queries_pct": null,
+        "gt_in_kept_queries_pct": null,
+        "gt_in_final_pred_pct": 87.731,
+        "final_pred_precision_pct": 95.845,
+        "unclaimed_gt_on_tp_share_pct": 31.401,
+        "unclaimed_gt_on_fn_share_pct": 68.599
+      },
+      "fn_buckets": {
+        "total_fn": 110,
+        "unclaimed_never_in_raw": 0,
+        "unclaimed_killed_by_score_or_filter": 0,
+        "unclaimed_final_lt50": 27,
+        "unclaimed_but_sem_ge50": 0,
+        "claimed_merged": 74,
+        "claimed_split": 7,
+        "claimed_bg_bleed_or_partial": 2
+      },
+      "fp_buckets": {
+        "total_fp": 68,
+        "pure_bg_lt10_gt": 15,
+        "merge_pred": 12,
+        "split_piece": 21,
+        "single_gt_low_iou": 20
+      }
+    },
+    "gt_contact_geometry": {
+      "total_gt": 193,
+      "gt_touch_2vox": 141,
+      "gt_touch_4vox": 150,
+      "gt_fg_vox": 7238097,
+      "cleft2_vox": 243785,
+      "cleft4_vox": 678213,
+      "pct_gt_touching_32nm": 73.06,
+      "pct_gt_touching_64nm": 77.72,
+      "pct_fg_vox_in_cleft2_32nm": 3.368,
+      "pct_fg_vox_in_cleft4_64nm": 9.37
+    },
+    "merge_anatomy": {
+      "total_merges": 27,
+      "dist_le_2vox_32nm": 27,
+      "dist_2_to_4vox_64nm": 0,
+      "dist_gt_4vox_64nm": 0,
+      "separated_by_cleft2_cut": 27,
+      "oracle_cleft2_cut_f1": 0.7325,
+      "oracle_cleft2_cut_tp_fp_fn": [
+        152,
+        70,
+        41
+      ],
+      "oracle_cleft2_cut_merges_left": 0
+    },
+    "split_anatomy": {
+      "total_splits": 18,
+      "at_16slice_seam": 2,
+      "cropped_disconnected_gt": 8,
+      "interior_or_xy_split": 8
+    }
+  }
+}

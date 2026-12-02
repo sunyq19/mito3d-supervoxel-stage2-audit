@@ -1,0 +1,210 @@
+{
+  "train": {
+    "n_cubes": 31,
+    "total_sv": 4332,
+    "total_edges": 4723,
+    "baseline_unet_bc": null
+  },
+  "val": {
+    "n_cubes": 4,
+    "total_sv": 874,
+    "total_edges": 1002,
+    "baseline_unet_bc": {
+      "f1": 0.4583,
+      "tp": 129,
+      "fp": 145,
+      "fn": 160,
+      "merges": 35,
+      "splits": 9,
+      "per_case": [
+        {
+          "name": "me2-beta_train01_z128",
+          "gt": 72,
+          "pred": 57,
+          "tp": 21,
+          "fp": 36,
+          "fn": 51,
+          "f1": 0.3256,
+          "fg_dice": 0.9106,
+          "merges": 8,
+          "splits": 3
+        },
+        {
+          "name": "me2-beta_train01_z352",
+          "gt": 84,
+          "pred": 66,
+          "tp": 34,
+          "fp": 32,
+          "fn": 50,
+          "f1": 0.4533,
+          "fg_dice": 0.9023,
+          "merges": 10,
+          "splits": 2
+        },
+        {
+          "name": "me2-beta_train01_z576",
+          "gt": 82,
+          "pred": 68,
+          "tp": 39,
+          "fp": 29,
+          "fn": 43,
+          "f1": 0.52,
+          "fg_dice": 0.9116,
+          "merges": 12,
+          "splits": 3
+        },
+        {
+          "name": "me2-beta_train01_z800",
+          "gt": 51,
+          "pred": 83,
+          "tp": 35,
+          "fp": 48,
+          "fn": 16,
+          "f1": 0.5224,
+          "fg_dice": 0.8479,
+          "merges": 5,
+          "splits": 1
+        }
+      ]
+    }
+  },
+  "test_center": {
+    "n_cubes": 3,
+    "total_sv": 568,
+    "total_edges": 823,
+    "baseline_unet_bc": {
+      "f1": 0.4826,
+      "tp": 83,
+      "fp": 68,
+      "fn": 110,
+      "merges": 27,
+      "splits": 18,
+      "per_case": [
+        {
+          "name": "me2-beta_test01",
+          "gt": 77,
+          "pred": 64,
+          "tp": 31,
+          "fp": 33,
+          "fn": 46,
+          "f1": 0.4397,
+          "fg_dice": 0.9084,
+          "merges": 13,
+          "splits": 11
+        },
+        {
+          "name": "me2-beta_test02",
+          "gt": 48,
+          "pred": 33,
+          "tp": 21,
+          "fp": 12,
+          "fn": 27,
+          "f1": 0.5185,
+          "fg_dice": 0.9262,
+          "merges": 6,
+          "splits": 1
+        },
+        {
+          "name": "me2-beta_test03",
+          "gt": 68,
+          "pred": 54,
+          "tp": 31,
+          "fp": 23,
+          "fn": 37,
+          "f1": 0.5082,
+          "fg_dice": 0.9131,
+          "merges": 8,
+          "splits": 6
+        }
+      ]
+    }
+  },
+  "test_unseen": {
+    "n_cubes": 6,
+    "total_sv": 1254,
+    "total_edges": 1832,
+    "baseline_unet_bc": {
+      "f1": 0.465,
+      "tp": 166,
+      "fp": 166,
+      "fn": 216,
+      "merges": 45,
+      "splits": 25,
+      "per_case": [
+        {
+          "name": "me2-beta_test01_outer_lo_z265",
+          "gt": 72,
+          "pred": 43,
+          "tp": 28,
+          "fp": 15,
+          "fn": 44,
+          "f1": 0.487,
+          "fg_dice": 0.8885,
+          "merges": 7,
+          "splits": 3
+        },
+        {
+          "name": "me2-beta_test01_outer_hi_z649",
+          "gt": 82,
+          "pred": 44,
+          "tp": 24,
+          "fp": 20,
+          "fn": 58,
+          "f1": 0.381,
+          "fg_dice": 0.8771,
+          "merges": 7,
+          "splits": 4
+        },
+        {
+          "name": "me2-beta_test02_outer_lo_z255",
+          "gt": 18,
+          "pred": 70,
+          "tp": 10,
+          "fp": 60,
+          "fn": 8,
+          "f1": 0.2273,
+          "fg_dice": 0.4322,
+          "merges": 2,
+          "splits": 2
+        },
+        {
+          "name": "me2-beta_test02_outer_hi_z639",
+          "gt": 60,
+          "pred": 39,
+          "tp": 28,
+          "fp": 11,
+          "fn": 32,
+          "f1": 0.5657,
+          "fg_dice": 0.9383,
+          "merges": 10,
+          "splits": 1
+        },
+        {
+          "name": "me2-beta_test03_outer_lo_z200",
+          "gt": 96,
+          "pred": 98,
+          "tp": 47,
+          "fp": 51,
+          "fn": 49,
+          "f1": 0.4845,
+          "fg_dice": 0.8618,
+          "merges": 11,
+          "splits": 12
+        },
+        {
+          "name": "me2-beta_test03_outer_hi_z584",
+          "gt": 54,
+          "pred": 38,
+          "tp": 29,
+          "fp": 9,
+          "fn": 25,
+          "f1": 0.6304,
+          "fg_dice": 0.9244,
+          "merges": 8,
+          "splits": 3
+        }
+      ]
+    }
+  },
+  "total_elapsed_s": 2179.7
+}

@@ -1,0 +1,387 @@
+{
+  "in_domain_clean": {
+    "gt": 43,
+    "pred": 44,
+    "tp": 33,
+    "fp": 11,
+    "fn": 10,
+    "f1": 0.7586206896551724,
+    "merges": 0,
+    "splits": 2,
+    "ratios": {
+      "final_fg_dice": 0.851,
+      "gt_in_raw_queries_pct": 96.402,
+      "gt_in_kept_queries_pct": 92.007,
+      "gt_in_final_pred_pct": 90.743,
+      "final_pred_precision_pct": 80.201,
+      "unclaimed_gt_on_tp_share_pct": 49.923,
+      "unclaimed_gt_on_fn_share_pct": 50.077
+    },
+    "fn_buckets": {
+      "total_fn": 10,
+      "unclaimed_never_in_raw": 2,
+      "unclaimed_killed_by_score_or_filter": 5,
+      "unclaimed_final_lt50": 7,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 0,
+      "claimed_split": 1,
+      "claimed_bg_bleed_or_partial": 2
+    },
+    "fp_buckets": {
+      "total_fp": 11,
+      "pure_bg_lt10_gt": 5,
+      "merge_pred": 0,
+      "split_piece": 3,
+      "single_gt_low_iou": 3
+    }
+  },
+  "in_domain_decoupled": {
+    "gt": 43,
+    "pred": 42,
+    "tp": 32,
+    "fp": 10,
+    "fn": 11,
+    "f1": 0.7529411764705882,
+    "merges": 1,
+    "splits": 1,
+    "ratios": {
+      "final_fg_dice": 0.838,
+      "gt_in_raw_queries_pct": 94.423,
+      "gt_in_kept_queries_pct": 87.091,
+      "gt_in_final_pred_pct": 86.222,
+      "final_pred_precision_pct": 81.516,
+      "unclaimed_gt_on_tp_share_pct": 48.24,
+      "unclaimed_gt_on_fn_share_pct": 51.76,
+      "sem_fg_dice": 0.892,
+      "sem_gt_recall_pct": 89.094,
+      "own_sem_in_raw_queries_pct": 98.939,
+      "own_sem_in_kept_queries_pct": 92.844,
+      "own_sem_in_final_pred_pct": 92.011
+    },
+    "fn_buckets": {
+      "total_fn": 11,
+      "unclaimed_never_in_raw": 4,
+      "unclaimed_killed_by_score_or_filter": 4,
+      "unclaimed_final_lt50": 8,
+      "unclaimed_but_sem_ge50": 1,
+      "claimed_merged": 0,
+      "claimed_split": 0,
+      "claimed_bg_bleed_or_partial": 3
+    },
+    "fp_buckets": {
+      "total_fp": 10,
+      "pure_bg_lt10_gt": 5,
+      "merge_pred": 0,
+      "split_piece": 0,
+      "single_gt_low_iou": 5
+    }
+  },
+  "in_domain_focus": {
+    "gt": 43,
+    "pred": 51,
+    "tp": 35,
+    "fp": 16,
+    "fn": 8,
+    "f1": 0.7446808510638298,
+    "merges": 0,
+    "splits": 3,
+    "ratios": {
+      "final_fg_dice": 0.899,
+      "gt_in_raw_queries_pct": 95.15,
+      "gt_in_kept_queries_pct": 93.176,
+      "gt_in_final_pred_pct": 93.176,
+      "final_pred_precision_pct": 86.808,
+      "unclaimed_gt_on_tp_share_pct": 51.739,
+      "unclaimed_gt_on_fn_share_pct": 48.261
+    },
+    "fn_buckets": {
+      "total_fn": 8,
+      "unclaimed_never_in_raw": 4,
+      "unclaimed_killed_by_score_or_filter": 2,
+      "unclaimed_final_lt50": 6,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 0,
+      "claimed_split": 1,
+      "claimed_bg_bleed_or_partial": 1
+    },
+    "fp_buckets": {
+      "total_fp": 16,
+      "pure_bg_lt10_gt": 10,
+      "merge_pred": 0,
+      "split_piece": 4,
+      "single_gt_low_iou": 2
+    }
+  },
+  "mitoem_hr_clean": {
+    "gt": 270,
+    "pred": 273,
+    "tp": 205,
+    "fp": 68,
+    "fn": 65,
+    "f1": 0.7550644567219152,
+    "merges": 2,
+    "splits": 10,
+    "ratios": {
+      "final_fg_dice": 0.863,
+      "gt_in_raw_queries_pct": 95.66,
+      "gt_in_kept_queries_pct": 87.716,
+      "gt_in_final_pred_pct": 87.417,
+      "final_pred_precision_pct": 85.157,
+      "unclaimed_gt_on_tp_share_pct": 35.781,
+      "unclaimed_gt_on_fn_share_pct": 64.219
+    },
+    "fn_buckets": {
+      "total_fn": 65,
+      "unclaimed_never_in_raw": 25,
+      "unclaimed_killed_by_score_or_filter": 11,
+      "unclaimed_final_lt50": 36,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 2,
+      "claimed_split": 5,
+      "claimed_bg_bleed_or_partial": 22
+    },
+    "fp_buckets": {
+      "total_fp": 68,
+      "pure_bg_lt10_gt": 32,
+      "merge_pred": 0,
+      "split_piece": 15,
+      "single_gt_low_iou": 21
+    }
+  },
+  "mitoem_hr_joint": {
+    "gt": 270,
+    "pred": 253,
+    "tp": 196,
+    "fp": 57,
+    "fn": 74,
+    "f1": 0.7495219885277247,
+    "merges": 2,
+    "splits": 5,
+    "ratios": {
+      "final_fg_dice": 0.829,
+      "gt_in_raw_queries_pct": 94.831,
+      "gt_in_kept_queries_pct": 81.309,
+      "gt_in_final_pred_pct": 80.989,
+      "final_pred_precision_pct": 84.945,
+      "unclaimed_gt_on_tp_share_pct": 27.389,
+      "unclaimed_gt_on_fn_share_pct": 72.611,
+      "sem_fg_dice": 0.884,
+      "sem_gt_recall_pct": 87.193,
+      "own_sem_in_raw_queries_pct": 99.056,
+      "own_sem_in_kept_queries_pct": 82.922,
+      "own_sem_in_final_pred_pct": 82.699
+    },
+    "fn_buckets": {
+      "total_fn": 74,
+      "unclaimed_never_in_raw": 25,
+      "unclaimed_killed_by_score_or_filter": 22,
+      "unclaimed_final_lt50": 47,
+      "unclaimed_but_sem_ge50": 15,
+      "claimed_merged": 2,
+      "claimed_split": 1,
+      "claimed_bg_bleed_or_partial": 24
+    },
+    "fp_buckets": {
+      "total_fp": 57,
+      "pure_bg_lt10_gt": 27,
+      "merge_pred": 0,
+      "split_piece": 6,
+      "single_gt_low_iou": 24
+    }
+  },
+  "mitoem_hr_decoupled": {
+    "gt": 270,
+    "pred": 259,
+    "tp": 201,
+    "fp": 58,
+    "fn": 69,
+    "f1": 0.7599243856332704,
+    "merges": 3,
+    "splits": 9,
+    "ratios": {
+      "final_fg_dice": 0.897,
+      "gt_in_raw_queries_pct": 95.818,
+      "gt_in_kept_queries_pct": 93.46,
+      "gt_in_final_pred_pct": 93.172,
+      "final_pred_precision_pct": 86.531,
+      "unclaimed_gt_on_tp_share_pct": 67.991,
+      "unclaimed_gt_on_fn_share_pct": 32.009,
+      "sem_fg_dice": 0.901,
+      "sem_gt_recall_pct": 89.993,
+      "own_sem_in_raw_queries_pct": 99.454,
+      "own_sem_in_kept_queries_pct": 95.981,
+      "own_sem_in_final_pred_pct": 95.705
+    },
+    "fn_buckets": {
+      "total_fn": 69,
+      "unclaimed_never_in_raw": 28,
+      "unclaimed_killed_by_score_or_filter": 7,
+      "unclaimed_final_lt50": 35,
+      "unclaimed_but_sem_ge50": 3,
+      "claimed_merged": 3,
+      "claimed_split": 6,
+      "claimed_bg_bleed_or_partial": 25
+    },
+    "fp_buckets": {
+      "total_fp": 58,
+      "pure_bg_lt10_gt": 21,
+      "merge_pred": 0,
+      "split_piece": 15,
+      "single_gt_low_iou": 22
+    }
+  },
+  "mitoem_hr_focus": {
+    "gt": 270,
+    "pred": 353,
+    "tp": 235,
+    "fp": 118,
+    "fn": 35,
+    "f1": 0.7544141252006421,
+    "merges": 4,
+    "splits": 12,
+    "ratios": {
+      "final_fg_dice": 0.875,
+      "gt_in_raw_queries_pct": 97.865,
+      "gt_in_kept_queries_pct": 93.447,
+      "gt_in_final_pred_pct": 93.356,
+      "final_pred_precision_pct": 82.373,
+      "unclaimed_gt_on_tp_share_pct": 79.243,
+      "unclaimed_gt_on_fn_share_pct": 20.757
+    },
+    "fn_buckets": {
+      "total_fn": 35,
+      "unclaimed_never_in_raw": 6,
+      "unclaimed_killed_by_score_or_filter": 19,
+      "unclaimed_final_lt50": 25,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 2,
+      "claimed_split": 5,
+      "claimed_bg_bleed_or_partial": 3
+    },
+    "fp_buckets": {
+      "total_fp": 118,
+      "pure_bg_lt10_gt": 97,
+      "merge_pred": 1,
+      "split_piece": 14,
+      "single_gt_low_iou": 6
+    }
+  },
+  "beta16_val_joint": {
+    "gt": 230,
+    "pred": 175,
+    "tp": 131,
+    "fp": 44,
+    "fn": 99,
+    "f1": 0.6469135802469136,
+    "merges": 25,
+    "splits": 17,
+    "ratios": {
+      "final_fg_dice": 0.813,
+      "gt_in_raw_queries_pct": 93.82,
+      "gt_in_kept_queries_pct": 82.441,
+      "gt_in_final_pred_pct": 81.345,
+      "final_pred_precision_pct": 81.289,
+      "unclaimed_gt_on_tp_share_pct": 17.671,
+      "unclaimed_gt_on_fn_share_pct": 82.329,
+      "sem_fg_dice": 0.896,
+      "sem_gt_recall_pct": 89.365,
+      "own_sem_in_raw_queries_pct": 95.967,
+      "own_sem_in_kept_queries_pct": 85.55,
+      "own_sem_in_final_pred_pct": 84.463
+    },
+    "fn_buckets": {
+      "total_fn": 99,
+      "unclaimed_never_in_raw": 30,
+      "unclaimed_killed_by_score_or_filter": 30,
+      "unclaimed_final_lt50": 60,
+      "unclaimed_but_sem_ge50": 24,
+      "claimed_merged": 24,
+      "claimed_split": 6,
+      "claimed_bg_bleed_or_partial": 9
+    },
+    "fp_buckets": {
+      "total_fp": 44,
+      "pure_bg_lt10_gt": 8,
+      "merge_pred": 14,
+      "split_piece": 13,
+      "single_gt_low_iou": 9
+    }
+  },
+  "beta16_val_decoupled": {
+    "gt": 230,
+    "pred": 165,
+    "tp": 130,
+    "fp": 35,
+    "fn": 100,
+    "f1": 0.6582278481012658,
+    "merges": 28,
+    "splits": 11,
+    "ratios": {
+      "final_fg_dice": 0.811,
+      "gt_in_raw_queries_pct": 92.149,
+      "gt_in_kept_queries_pct": 81.405,
+      "gt_in_final_pred_pct": 80.376,
+      "final_pred_precision_pct": 81.874,
+      "unclaimed_gt_on_tp_share_pct": 25.019,
+      "unclaimed_gt_on_fn_share_pct": 74.981,
+      "sem_fg_dice": 0.887,
+      "sem_gt_recall_pct": 86.319,
+      "own_sem_in_raw_queries_pct": 96.7,
+      "own_sem_in_kept_queries_pct": 86.674,
+      "own_sem_in_final_pred_pct": 85.608
+    },
+    "fn_buckets": {
+      "total_fn": 100,
+      "unclaimed_never_in_raw": 40,
+      "unclaimed_killed_by_score_or_filter": 26,
+      "unclaimed_final_lt50": 66,
+      "unclaimed_but_sem_ge50": 27,
+      "claimed_merged": 18,
+      "claimed_split": 3,
+      "claimed_bg_bleed_or_partial": 13
+    },
+    "fp_buckets": {
+      "total_fp": 35,
+      "pure_bg_lt10_gt": 7,
+      "merge_pred": 9,
+      "split_piece": 8,
+      "single_gt_low_iou": 11
+    }
+  },
+  "beta16_val_focus": {
+    "gt": 230,
+    "pred": 237,
+    "tp": 182,
+    "fp": 55,
+    "fn": 48,
+    "f1": 0.7794432548179872,
+    "merges": 9,
+    "splits": 23,
+    "ratios": {
+      "final_fg_dice": 0.899,
+      "gt_in_raw_queries_pct": 93.123,
+      "gt_in_kept_queries_pct": 88.923,
+      "gt_in_final_pred_pct": 88.001,
+      "final_pred_precision_pct": 91.878,
+      "unclaimed_gt_on_tp_share_pct": 69.831,
+      "unclaimed_gt_on_fn_share_pct": 30.169
+    },
+    "fn_buckets": {
+      "total_fn": 48,
+      "unclaimed_never_in_raw": 12,
+      "unclaimed_killed_by_score_or_filter": 19,
+      "unclaimed_final_lt50": 31,
+      "unclaimed_but_sem_ge50": 0,
+      "claimed_merged": 10,
+      "claimed_split": 5,
+      "claimed_bg_bleed_or_partial": 2
+    },
+    "fp_buckets": {
+      "total_fp": 55,
+      "pure_bg_lt10_gt": 17,
+      "merge_pred": 5,
+      "split_piece": 26,
+      "single_gt_low_iou": 7
+    }
+  }
+}

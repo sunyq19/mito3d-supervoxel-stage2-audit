@@ -1,0 +1,103 @@
+{
+  "config": "edt_peaks_d9_bd035",
+  "elapsed_s": 198.5,
+  "voxel_support_audit": [
+    {
+      "case": "me2-beta_test01",
+      "raw_fg_vox": 2047810,
+      "base_ws_vox": 2044551,
+      "edt_sv_vox": 2047596,
+      "edt_vs_raw_fg_missing_vox": 214,
+      "edt_vs_base_xor_vox": 3249,
+      "edt_vs_base_iou": 0.998413
+    },
+    {
+      "case": "me2-beta_test02",
+      "raw_fg_vox": 2282889,
+      "base_ws_vox": 2280322,
+      "edt_sv_vox": 2282569,
+      "edt_vs_raw_fg_missing_vox": 320,
+      "edt_vs_base_xor_vox": 2293,
+      "edt_vs_base_iou": 0.998995
+    },
+    {
+      "case": "me2-beta_test03",
+      "raw_fg_vox": 2300991,
+      "base_ws_vox": 2300443,
+      "edt_sv_vox": 2300929,
+      "edt_vs_raw_fg_missing_vox": 62,
+      "edt_vs_base_xor_vox": 530,
+      "edt_vs_base_iou": 0.99977
+    }
+  ],
+  "graph_sizes": [
+    {
+      "case": "me2-beta_test01",
+      "n_sv": 203,
+      "touch_edges": 204,
+      "gap6_edges": 290
+    },
+    {
+      "case": "me2-beta_test02",
+      "n_sv": 178,
+      "touch_edges": 212,
+      "gap6_edges": 307
+    },
+    {
+      "case": "me2-beta_test03",
+      "n_sv": 187,
+      "touch_edges": 167,
+      "gap6_edges": 226
+    }
+  ],
+  "oracle_2x2_plus_gap6": {
+    "touch_keep_bg": {
+      "f1": 0.7101,
+      "tp": 158,
+      "fp": 94,
+      "fn": 35,
+      "merges": 0,
+      "splits": 15
+    },
+    "touch_filter_bg": {
+      "f1": 0.8,
+      "tp": 158,
+      "fp": 44,
+      "fn": 35,
+      "merges": 0,
+      "splits": 15
+    },
+    "gap6_keep_bg": {
+      "f1": 0.7178,
+      "tp": 159,
+      "fp": 91,
+      "fn": 34,
+      "merges": 0,
+      "splits": 14
+    },
+    "gap6_filter_bg": {
+      "f1": 0.8092,
+      "tp": 159,
+      "fp": 41,
+      "fn": 34,
+      "merges": 0,
+      "splits": 14
+    },
+    "global_keep_bg": {
+      "f1": 0.7837,
+      "tp": 163,
+      "fp": 60,
+      "fn": 30,
+      "merges": 0,
+      "splits": 0
+    },
+    "global_filter_bg": {
+      "f1": 0.8907,
+      "tp": 163,
+      "fp": 10,
+      "fn": 30,
+      "merges": 0,
+      "splits": 0
+    }
+  }
+}
